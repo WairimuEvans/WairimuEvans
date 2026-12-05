@@ -8,7 +8,9 @@ I'm interested in technology, programming, and building practical digital projec
 I'm looking to collaborate on beginner-friendly web development and open-source projects.
 
 ## Collaboration
-https://github.com/Daisy10688/programming-languages-overview
+
+* https://github.com/Daisy10688/programming-languages-overview
+* https://github.com/Quantums-meruit/CommunityLink.git
 
 ## Skills I'm Building
 
@@ -35,6 +37,9 @@ https://github.com/Daisy10688/programming-languages-overview
 user.name=Jeff Evans Wairimu
 user.email=evanswjeff@gmail.com
 ```
+## Live Page
+
+https://wairimuevans.github.io/WairimuEvans/
 
 ## How to Reach Me
 
